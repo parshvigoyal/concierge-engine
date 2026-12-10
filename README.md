@@ -4,6 +4,8 @@ A WhatsApp-style AI concierge for homestays. It answers guests in five languages
 
 **Live demo:** [concierge-engine.streamlit.app](https://concierge-engine.streamlit.app/)
 
+**Browser-only version:** [concierge-engine-prototype](https://github.com/parshvigoyal/concierge-engine-prototype) runs entirely in the browser, with no server and no API keys.
+
 Built by **Parshvi Goyal**. This is my own clean-room implementation of the concierge design I worked on; it uses a fictional sample property and no company code or data.
 
 ---
